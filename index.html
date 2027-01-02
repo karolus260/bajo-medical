@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bajo Medical provides IV Drip services in selected areas of Bali. Contact our team for information and appointments.">
+    <title>Bajo Medical | The IV Drip Bali</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo" aria-label="Bajo Medical home">
+                <img src="images/logo.png" alt="Bajo Medical Logo">
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" data-en="Home" data-id="Beranda">Home</a>
+                <a href="#services" data-en="Services" data-id="Layanan">Services</a>
+                <a href="#about" data-en="About Us" data-id="Tentang Kami">About Us</a>
+                <a href="#reviews" data-en="Reviews" data-id="Ulasan">Reviews</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="language-toggle" id="languageToggle"
+                        aria-label="Switch to Indonesian">
+                    ID
+                </button>
+
+                <a href="https://wa.me/6285738304853"
+                   class="nav-booking"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   data-en="Book Now"
+                   data-id="Pesan Sekarang">
+                    Book Now
+                </a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+
+            <div class="hero-background">
+                <img src="images/hero.jpeg"
+                     alt="Bajo Medical wellness service">
+            </div>
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content container">
+
+                <span class="hero-label"
+                      data-en="YOUR WELLNESS, OUR PRIORITY"
+                      data-id="KESEHATAN ANDA, PRIORITAS KAMI">
+                    YOUR WELLNESS, OUR PRIORITY
+                </span>
+
+                <h1>
+                    Feel Better.<br>
+                    <span>Live Healthier.</span>
+                </h1>
+
+                <p data-en="Explore our IV Drip services and contact our team for information and professional assessment."
+                   data-id="Jelajahi layanan IV Drip kami dan hubungi tim untuk mendapatkan informasi serta penilaian profesional.">
+                    Explore our IV Drip services and contact our team for information and professional assessment.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#services"
+                       class="btn-primary"
+                       data-en="Explore Our Services"
+                       data-id="Jelajahi Layanan">
+                        Explore Our Services
+                    </a>
+
+                    <a href="https://wa.me/6285738304853"
+                       class="btn-outline"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       data-en="Book Now"
+                       data-id="Pesan Sekarang">
+                        Book Now
+                    </a>
+
+                </div>
+
+                <div class="hero-note">
+                    <span class="hero-note-dot"></span>
+                    <span data-en="Serving selected areas in Bali"
+                          data-id="Melayani beberapa area di Bali">
+                        Serving selected areas in Bali
+                    </span>
+                </div>
+
+            </div>
+
+            <div class="hero-bottom">
+                <span>BAJO MEDICAL</span>
+                <span>THE IV DRIP BALI</span>
+            </div>
+
+        </section>
+
+
+        <!-- INTRO STRIP -->
+        <section class="intro-strip">
+
+            <div class="container intro-content">
+
+                <div>
+                    <span class="intro-small"
+                          data-en="PERSONALIZED WELLNESS"
+                          data-id="LAYANAN WELLNESS PERSONAL">
+                        PERSONALIZED WELLNESS
+                    </span>
+
+                    <h2 data-en="Care that puts you first."
+                        data-id="Perawatan yang mengutamakan Anda.">
+                        Care that puts you first.
+                    </h2>
+                </div>
+
+                <p data-en="Connect with our team to learn about available services and professional assessment."
+                   data-id="Hubungi tim kami untuk mengetahui layanan yang tersedia dan mendapatkan penilaian profesional.">
+                    Connect with our team to learn about available services and professional assessment.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SERVICES -->
+        <section class="services-section section-padding" id="services">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label"
+                          data-en="WHAT WE OFFER"
+                          data-id="LAYANAN KAMI">
+                        WHAT WE OFFER
+                    </span>
+
+                    <h2 data-en="Our <span>Services</span>"
+                        data-id="Layanan <span>Kami</span>">
+                        Our <span>Services</span>
+                    </h2>
+
+                    <p data-en="Explore our services, view the details and contact our team for booking information."
+                       data-id="Jelajahi layanan kami, lihat detailnya, dan hubungi tim untuk informasi pemesanan.">
+                        Explore our services, view the details and contact our team for booking information.
+                    </p>
+
+                </div>
+
+
+                <!-- SERVICE FILTER -->
+                <div class="service-filters">
+
+                    <button class="filter-btn active"
+                            data-filter="all"
+                            data-en="All Services"
+                            data-id="Semua Layanan">
+                        All Services
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="iv"
+                            data-en="IV Drip"
+                            data-id="IV Drip">
+                        IV Drip
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="injection"
+                            data-en="Injection"
+                            data-id="Injeksi">
+                        Injection
+                    </button>
+
+                </div>
+
+
+                <!-- SERVICE CARDS GENERATED BY JAVASCRIPT -->
+                <div class="service-grid" id="serviceGrid"></div>
+
+
+                <p class="medical-note"
+                   data-en="All services are subject to professional medical assessment. Contact our team for service details, suitability, pricing and availability."
+                   data-id="Seluruh layanan memerlukan penilaian medis profesional. Hubungi tim kami untuk informasi detail, kesesuaian, harga, dan ketersediaan layanan.">
+                    All services are subject to professional medical assessment. Contact our team for service details, suitability, pricing and availability.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="about-section section-padding" id="about">
+
+            <div class="container about-container">
+
+                <div class="about-image">
+
+                    <img src="images/about.jpeg"
+                         alt="Bajo Medical team"
+                         loading="lazy">
+
+                    <div class="about-image-label">
+                        <span>BAJO MEDICAL</span>
+
+                        <small data-en="Your Wellness, Our Priority"
+                               data-id="Kesehatan Anda, Prioritas Kami">
+                            Your Wellness, Our Priority
+                        </small>
+                    </div>
+
+                </div>
+
+
+                <div class="about-content">
+
+                    <span class="section-label"
+                          data-en="ABOUT BAJO MEDICAL"
+                          data-id="TENTANG BAJO MEDICAL">
+                        ABOUT BAJO MEDICAL
+                    </span>
+
+                    <h2 data-en="Your Health & Wellness, <span>Our Priority.</span>"
+                        data-id="Kesehatan dan Kesejahteraan Anda, <span>Prioritas Kami.</span>">
+                        Your Health & Wellness, <span>Our Priority.</span>
+                    </h2>
+
+                    <p data-en="Bajo Medical provides IV Drip services in selected areas of Bali. We aim to make it easier for clients to connect with our team and learn about available services."
+                       data-id="Bajo Medical menyediakan layanan IV Drip di beberapa area Bali. Kami berupaya memudahkan pelanggan untuk terhubung dengan tim dan memperoleh informasi mengenai layanan yang tersedia.">
+                        Bajo Medical provides IV Drip services in selected areas of Bali. We aim to make it easier for clients to connect with our team and learn about available services.
+                    </p>
+
+
+                    <div class="about-features">
+
+                        <div class="about-feature">
+                            <span class="feature-icon">✦</span>
+
+                            <div>
+                                <h3 data-en="Professional Team"
+                                    data-id="Tim Profesional">
+                                    Professional Team
+                                </h3>
+
+                                <p data-en="Connect with our medical team for service information and assessment."
+                                   data-id="Hubungi tim medis kami untuk informasi layanan dan penilaian profesional.">
+                                    Connect with our medical team for service information and assessment.
+                                </p>
+                            </div>
+                        </div>
+
+
+                        <div class="about-feature">
+                            <span class="feature-icon">✦</span>
+
+                            <div>
+                                <h3 data-en="Personalized Attention"
+                                    data-id="Perhatian Personal">
+                                    Personalized Attention
+                                </h3>
+
+                                <p data-en="Our team can help explain service information and availability."
+                                   data-id="Tim kami dapat membantu menjelaskan informasi dan ketersediaan layanan.">
+                                    Our team can help explain service information and availability.
+                                </p>
+                            </div>
+                        </div>
+
+
+                        <div class="about-feature">
+                            <span class="feature-icon">✦</span>
+
+                            <div>
+                                <h3 data-en="Service Information"
+                                    data-id="Informasi Layanan">
+                                    Service Information
+                                </h3>
+
+                                <p data-en="Ask our team about service details, suitability and appointment availability."
+                                   data-id="Tanyakan kepada tim kami mengenai detail, kesesuaian layanan, dan ketersediaan jadwal.">
+                                    Ask our team about service details, suitability and appointment availability.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <a href="https://wa.me/6285738304853"
+                       class="about-button"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       data-en="Book Now →"
+                       data-id="Book Sekarang →">
+                        Book Now →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- REVIEWS -->
+        <!-- These are example reviews, not genuine customer testimonials. -->
+        <section class="reviews-section" id="reviews">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label"
+                          data-en="CLIENT EXPERIENCE"
+                          data-id="PENGALAMAN PELANGGAN">
+                        CLIENT EXPERIENCE
+                    </span>
+
+                    <h2 data-en="What People <span>Say</span>"
+                        data-id="Apa Kata <span>Mereka</span>">
+                        What People <span>Say</span>
+                    </h2>
+
+                    <p data-en="Illustrative review layout. Replace these examples with genuine customer feedback before publishing."
+                       data-id="Contoh tampilan ulasan. Ganti contoh ini dengan ulasan pelanggan asli sebelum dipublikasikan.">
+                        Illustrative review layout. Replace these examples with genuine customer feedback before publishing.
+                    </p>
+
+                </div>
+
+
+                <div class="reviews-grid">
+
+                    <article class="review-card">
+
+                        <span class="sample-label"
+                              data-en="SAMPLE REVIEW"
+                              data-id="CONTOH ULASAN">
+                            SAMPLE REVIEW
+                        </span>
+
+                        <div class="review-stars"
+                             aria-label="Illustrative five-star display">
+                            ★★★★★
+                        </div>
+
+                        <p class="review-text">
+                            “A sample of the welcoming and professional experience guests can expect from Bajo Medical.”
+                        </p>
+
+                        <div class="review-profile">
+                            <img src="https://i.pravatar.cc/100?img=12"
+                                 alt="Illustrative profile image"
+                                 loading="lazy">
+
+                            <div>
+                                <h4>Oliver Bennett</h4>
+                                <span>United Kingdom · Example profile</span>
+                            </div>
+                        </div>
+
+                    </article>
+
+
+                    <article class="review-card">
+
+                        <span class="sample-label"
+                              data-en="SAMPLE REVIEW"
+                              data-id="CONTOH ULASAN">
+                            SAMPLE REVIEW
+                        </span>
+
+                        <div class="review-stars"
+                             aria-label="Illustrative five-star display">
+                            ★★★★★
+                        </div>
+
+                        <p class="review-text">
+                            “An example of a comfortable, friendly and attentive service experience in Bali.”
+                        </p>
+
+                        <div class="review-profile">
+                            <img src="https://i.pravatar.cc/100?img=47"
+                                 alt="Illustrative profile image"
+                                 loading="lazy">
+
+                            <div>
+                                <h4>Sophie Laurent</h4>
+                                <span>France · Example profile</span>
+                            </div>
+                        </div>
+
+                    </article>
+
+
+                    <article class="review-card">
+
+                        <span class="sample-label"
+                              data-en="SAMPLE REVIEW"
+                              data-id="CONTOH ULASAN">
+                            SAMPLE REVIEW
+                        </span>
+
+                        <div class="review-stars"
+                             aria-label="Illustrative five-star display">
+                            ★★★★★
+                        </div>
+
+                        <p class="review-text">
+                            “A sample highlighting the importance of professional care and clear communication.”
+                        </p>
+
+                        <div class="review-profile">
+                            <img src="https://i.pravatar.cc/100?img=11"
+                                 alt="Illustrative profile image"
+                                 loading="lazy">
+
+                            <div>
+                                <h4>Luca Moretti</h4>
+                                <span>Italy · Example profile</span>
+                            </div>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+        <section class="contact-section section-padding" id="contact">
+
+            <div class="container contact-container">
+
+                <div class="contact-content">
+
+                    <span class="section-label"
+                          data-en="GET IN TOUCH"
+                          data-id="HUBUNGI KAMI">
+                        GET IN TOUCH
+                    </span>
+
+                    <h2 data-en="Let's Talk About <span>Your Wellness.</span>"
+                        data-id="Mari Bicarakan <span>Kesehatan Anda.</span>">
+                        Let's Talk About <span>Your Wellness.</span>
+                    </h2>
+
+                    <p data-en="Have questions about our services? Our team is ready to help with information and appointment enquiries."
+                       data-id="Punya pertanyaan mengenai layanan kami? Tim kami siap membantu memberikan informasi dan menerima pertanyaan mengenai janji layanan.">
+                        Have questions about our services? Our team is ready to help with information and appointment enquiries.
+                    </p>
+
+
+                    <div class="contact-details">
+
+                        <div class="contact-item">
+                            <span class="contact-icon">✆</span>
+
+                            <div>
+                                <small>WHATSAPP</small>
+                                <a href="https://wa.me/6285738304853"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    +62 857 3830 4853
+                                </a>
+                            </div>
+                        </div>
+
+
+                        <div class="contact-item">
+                            <span class="contact-icon">✉</span>
+
+                            <div>
+                                <small>EMAIL</small>
+                                <a href="mailto:bajomedical02@gmail.com">
+                                    bajomedical02@gmail.com
+                                </a>
+                            </div>
+                        </div>
+
+
+                        <div class="contact-item">
+                            <span class="contact-icon">⌖</span>
+
+                            <div>
+                                <small data-en="SERVICE AREA"
+                                       data-id="AREA LAYANAN">
+                                    SERVICE AREA
+                                </small>
+
+                                <span class="service-area-list">
+                                    Uluwatu, Ungasan, Nusa Dua, Kuta, Seminyak, Legian, Sanur, Canggu
+                                </span>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <a href="https://wa.me/6285738304853"
+                       class="btn-primary contact-button"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       data-en="Chat With Us"
+                       data-id="Hubungi Kami">
+                        Chat With Us
+                    </a>
+
+                </div>
+
+
+                <div class="contact-image">
+
+                    <div class="contact-image-overlay">
+                        <span>BAJO MEDICAL</span>
+
+                        <h3 data-en="Here for your wellness journey."
+                            data-id="Menemani perjalanan kesehatan Anda.">
+                            Here for your wellness journey.
+                        </h3>
+
+                        <p>THE IV DRIP BALI</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-main">
+
+            <!-- BRAND -->
+            <div class="footer-brand">
+
+                <a href="#home" class="footer-logo">
+                    <img src="images/logo.png" alt="Bajo Medical Logo">
+                </a>
+
+                <p data-en="Your wellness, our priority. Contact our team to learn more about our services."
+                   data-id="Kesehatan Anda adalah prioritas kami. Hubungi tim kami untuk mengetahui lebih lanjut tentang layanan kami.">
+                    Your wellness, our priority. Contact our team to learn more about our services.
+                </p>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+            <div class="footer-column">
+
+                <h4 data-en="Quick Links" data-id="Tautan">
+                    Quick Links
+                </h4>
+
+                <a href="#home" data-en="Home" data-id="Beranda">Home</a>
+                <a href="#services" data-en="Services" data-id="Layanan">Services</a>
+                <a href="#about" data-en="About Us" data-id="Tentang Kami">About Us</a>
+                <a href="#reviews" data-en="Reviews" data-id="Ulasan">Reviews</a>
+
+            </div>
+
+
+            <!-- SERVICES -->
+            <div class="footer-column">
+
+                <h4 data-en="Our Services" data-id="Layanan Kami">
+                    Our Services
+                </h4>
+
+                <a href="#services"
+                   data-en="IV Drip Services"
+                   data-id="Layanan IV Drip">
+                    IV Drip Services
+                </a>
+
+                <a href="#services"
+                   data-en="Injection Services"
+                   data-id="Layanan Injeksi">
+                    Injection Services
+                </a>
+
+            </div>
+
+
+            <!-- CONTACT -->
+            <div class="footer-column">
+
+                <h4 data-en="Contact" data-id="Kontak">
+                    Contact
+                </h4>
+
+                <a href="https://wa.me/6285738304853"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    +62 857 3830 4853
+                </a>
+
+                <a href="mailto:bajomedical02@gmail.com">
+                    bajomedical02@gmail.com
+                </a>
+
+                <span>
+                    Uluwatu · Ungasan · Nusa Dua · Kuta · Seminyak · Legian · Sanur · Canggu
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+        <div class="container footer-bottom">
+
+            <p>
+                © <span id="currentYear"></span> Bajo Medical.
+                <span data-en="All rights reserved."
+                      data-id="Hak cipta dilindungi.">
+                    All rights reserved.
+                </span>
+            </p>
+
+            <p data-en="The IV Drip Bali"
+               data-id="Layanan IV Drip Bali">
+                The IV Drip Bali
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- SERVICE DETAIL MODAL IS CREATED BY JAVASCRIPT -->
+
+
+    <!-- WHATSAPP FLOATING BUTTON -->
+    <a href="https://wa.me/6285738304853"
+       class="whatsapp-float"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Contact Bajo Medical on WhatsApp">
+        <span>✆</span>
+    </a>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
